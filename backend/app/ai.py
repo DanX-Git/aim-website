@@ -41,7 +41,7 @@ def gemini_request(contents, system_instruction):
     if not key:
         raise AIUnavailable("GEMINI_API_KEY is missing on Render.")
 
-    model = os.getenv("GEMINI_MODEL", "gemini-2.5-flash")
+    model = os.getenv("GEMINI_MODEL", "gemini-3.5-flash-lite")
     url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
 
     body = {
@@ -50,7 +50,6 @@ def gemini_request(contents, system_instruction):
         },
         "contents": contents,
         "generationConfig": {
-            "temperature": 0.7,
             "maxOutputTokens": 4000
         }
     }
