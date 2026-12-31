@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+pandas
+numpy
+openpyxl
+python-multipart
+pytest
+httpx
+sqlalchemy
+bcrypt
+pyjwt
+pyarrow
+xlrd
+psycopg2-binary
